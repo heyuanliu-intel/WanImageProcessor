@@ -1,0 +1,15 @@
+{
+  "_blocks_class_name": "Wan225BI2VImageProcessor",
+  "_class_name": "ModularPipeline",
+  "_diffusers_version": "0.35.0.dev0",
+  "patch_size": [
+    1,
+    2,
+    2
+  ],
+  "vae_stride": [
+    4,
+    16,
+    16
+  ]
+}
